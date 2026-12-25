@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 20016,
-  "versionName": "2.0.6",
+  "versionCode": 20017,
+  "versionName": "2.0.7",
   "minVersionCode": 0,
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "05a7ccea7bbf0b72987051059821e23e990edcbbd1ebc37641cf504e843bc4fe",
-  "sizeBytes": 26049933,
-  "changelogEn": "Craft 2.0.6: launcher unlocked. Any server IP/port can be selected; Play writes the selected server name/IP/port to SAMP/main.ini and launches with it."
+  "sha256": "8d29439cb39f40ca67d6fac73a7fde9bf97e8a8e19b16ed08028778cf6ebba19",
+  "sizeBytes": 26066049,
+  "changelogEn": "Craft 2.0.7: iPhone-style phone overlay in game. Type /phone to open it, swipe up to unlock; Pool, GPS, Themes, Mashin, Tamas and Payamak included."
 }
