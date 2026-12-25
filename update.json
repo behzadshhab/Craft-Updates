@@ -6,6 +6,5 @@
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
   "sha256": "05a7ccea7bbf0b72987051059821e23e990edcbbd1ebc37641cf504e843bc4fe",
   "sizeBytes": 26049933,
-  "changelogEn": "Craft 2.0.5: fix Play crash when SAMP/main.ini is missing; launcher creates a default main.ini and native init is guarded/logged.",
-  "changeLogEn": "Craft 2.0.6: launcher unlocked. Any server IP/port can be selected; Play writes the selected server name/IP/port to SAMP/main.ini and launches with it."
+  "changelogEn": "Craft 2.0.6: launcher unlocked. Any server IP/port can be selected; Play writes the selected server name/IP/port to SAMP/main.ini and launches with it."
 }
