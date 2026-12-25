@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 20018,
-  "versionName": "2.0.8",
+  "versionCode": 20019,
+  "versionName": "2.0.9",
   "minVersionCode": 0,
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "72a2373c3d5ffe2ffb0448bccb4b48396f89d4e494581b79c6b0156955b7c965",
-  "sizeBytes": 26069829,
-  "changelogEn": "Craft 2.0.8: old approved iPhone phone restored (lock/home/themes, Pool, GPS, Mashin, Tamas, Payamak), live minimap top-left and pause-map player fix, trees/LOD draw distance and streaming fix."
+  "sha256": "f9c9daa7908074ada76fe02117539e971ab96860b50d2235f1c7fa68c84657b5",
+  "sizeBytes": 26882026,
+  "changelogEn": "Craft 2.0.9: photorealistic Vinewood phone wallpaper full-bleed on lock/home, visible glossy Pool (gold), GPS (red), Themes (purple), Mashin (blue) icons, dock only Tamas/Payamak, live top-left minimap always drawn and pause-map player marker, ALT single tap press/release pulse with no latch/stuck state."
 }
