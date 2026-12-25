@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 20017,
-  "versionName": "2.0.7",
+  "versionCode": 20018,
+  "versionName": "2.0.8",
   "minVersionCode": 0,
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "8d29439cb39f40ca67d6fac73a7fde9bf97e8a8e19b16ed08028778cf6ebba19",
-  "sizeBytes": 26066049,
-  "changelogEn": "Craft 2.0.7: iPhone-style phone overlay in game. Type /phone to open it, swipe up to unlock; Pool, GPS, Themes, Mashin, Tamas and Payamak included."
+  "sha256": "72a2373c3d5ffe2ffb0448bccb4b48396f89d4e494581b79c6b0156955b7c965",
+  "sizeBytes": 26069829,
+  "changelogEn": "Craft 2.0.8: old approved iPhone phone restored (lock/home/themes, Pool, GPS, Mashin, Tamas, Payamak), live minimap top-left and pause-map player fix, trees/LOD draw distance and streaming fix."
 }
