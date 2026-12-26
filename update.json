@@ -5,8 +5,6 @@
   "minVersionCode": 0,
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
   "sha256": "9659c23f1c6986874a985a73f1c6101cf53317bb712ee029a2ddfee599a90e04",
-  "sizeBytes": 26882026,
-  "changelogEn": "Craft 2.0.9: photorealistic Vinewood phone wallpaper full-bleed on lock/home, visible glossy Pool (gold), GPS (red), Themes (purple), Mashin (blue) icons, dock only Tamas/Payamak, live top-left minimap always drawn and pause-map player marker, ALT single tap press/release pulse with no latch/stuck state.",
-  "size": 26878874,
-  "changelog": "Craft 2.1.0: Vinewood phone wallpaper + home icons fixed, live minimap, ALT Walk pulse"
+  "sizeBytes": 26878874,
+  "changelogEn": "Craft 2.1.0: Vinewood phone wallpaper + home icons fixed, live minimap, ALT Walk pulse"
 }
