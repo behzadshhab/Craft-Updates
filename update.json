@@ -6,5 +6,5 @@
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
   "sha256": "a2b8b272b0c0970dac9cf9f42f0efb8d0041422137adde475d5c3af2d113b5df",
   "sizeBytes": 26881718,
-  "changelogEn": "Craft 2.1.1: phone wallpaper RwRaster fix, lock clock + home labels, live minimap"
+  "changelogEn": "Craft 2.1.2: phone text (font atlas 8888) + live minimap fix"
 }
