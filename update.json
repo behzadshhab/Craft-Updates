@@ -1,10 +1,8 @@
 {
-  "schema": 1,
-  "versionCode": 20024,
-  "versionName": "2.1.4",
-  "minVersionCode": 0,
+  "versionCode": 20025,
+  "versionName": "2.1.5",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "e4faf6b7ab71b2c80f390b714effa1fe8a7a7d8dc10e3a7cab1338f6e5cb2f4f",
-  "sizeBytes": 26882934,
-  "changelogEn": "Craft 2.1.4: phone layout, SMS input, Mashin, Tamas keypad, minimap"
+  "sha256": "957e0dd3aa2df96f72e98db4edf1e2440a18ab38a39c429484192c73663a4d9b",
+  "sizeBytes": 26954206,
+  "notes": "Phone chic 3D glossy icons, Tamas handset, Payamak envelope, circular textured minimap (bundled static map)"
 }
