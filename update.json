@@ -1,8 +1,8 @@
 {
-  "versionCode": 20026,
-  "versionName": "2.1.6",
+  "versionCode": 20027,
+  "versionName": "2.1.7",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "a5620c39f2b2cd0cf1f3fc1b8e3c82cdd67066b43fb7a48929cc2e44f6dfe328",
-  "sizeBytes": 26954742,
-  "notes": "Dark glass phone pages, large glossy cards, minimap texture and tap-to-pause-map fix"
+  "sha256": "65a058c7ee4153dc4b11889edf0c7af4d2f0433926cf27dce75da77f33b8f4b0",
+  "sizeBytes": 28098654,
+  "notes": "Craft 2.1.7: real samp_map minimap, lag fix, Tamas text fit, version fix"
 }
