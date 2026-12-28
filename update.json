@@ -1,8 +1,8 @@
 {
-  "versionCode": 20025,
-  "versionName": "2.1.5",
+  "versionCode": 20026,
+  "versionName": "2.1.6",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "957e0dd3aa2df96f72e98db4edf1e2440a18ab38a39c429484192c73663a4d9b",
-  "sizeBytes": 26954206,
-  "notes": "Phone chic 3D glossy icons, Tamas handset, Payamak envelope, circular textured minimap (bundled static map)"
+  "sha256": "a5620c39f2b2cd0cf1f3fc1b8e3c82cdd67066b43fb7a48929cc2e44f6dfe328",
+  "sizeBytes": 26954742,
+  "notes": "Dark glass phone pages, large glossy cards, minimap texture and tap-to-pause-map fix"
 }
