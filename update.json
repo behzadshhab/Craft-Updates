@@ -4,7 +4,7 @@
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
   "sha256": "57eab41f8474e42332a1223458041bd97f30bfdfff4b21f7db67095b980dba47",
   "sizeBytes": 28095782,
-  "notes": "Craft 2.1.7: real samp_map minimap, lag fix, Tamas text fit, version fix",
+  "notes": "Craft 2.1.8: minimap tap opens pause map, Tamas full labels centered",
   "mandatory": false,
   "changelog": "2.1.8: minimap tap opens pause map; Tamas full labels Pak Kardan/Tamas/Javab/Ghat, centered keypad numbers."
 }
