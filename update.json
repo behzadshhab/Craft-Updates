@@ -1,8 +1,8 @@
 {
-  "versionCode": 20031,
-  "versionName": "2.2.1",
+  "versionCode": 20032,
+  "versionName": "2.2.2",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "e7c2ddb46ab85172e583aef173af36d1faf2fa6d627bad339e2db49bfb5cdaa2",
-  "sizeBytes": 28112642,
-  "notes": "In-game Display settings (brightness, visual effects, resolution, draw distance, shadows, reflections, subtitles) and other in-game settings now persist. Main map now shows player direction arrow, markers and waypoint."
+  "sha256": "00138cffcc7217d27b590d8cf1385b518d660bd3d8f75a8b6d873f3e2dd1cfbe",
+  "sizeBytes": 28110782,
+  "notes": "Main map player arrow, markers and waypoint fixed. Guard, jump and touch buttons fixed."
 }
