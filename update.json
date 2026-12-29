@@ -1,8 +1,8 @@
 {
-  "versionCode": 20030,
-  "versionName": "2.2.0",
+  "versionCode": 20031,
+  "versionName": "2.2.1",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "7caf5c38d78d1817ee78eea70322512c8fe337e1a6c0fd602715df0d9a87a8fb",
-  "sizeBytes": 28099414,
-  "notes": "Graphics settings now persist after exiting and re-entering the launcher."
+  "sha256": "e7c2ddb46ab85172e583aef173af36d1faf2fa6d627bad339e2db49bfb5cdaa2",
+  "sizeBytes": 28112642,
+  "notes": "In-game Display settings (brightness, visual effects, resolution, draw distance, shadows, reflections, subtitles) and other in-game settings now persist. Main map now shows player direction arrow, markers and waypoint."
 }
