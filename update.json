@@ -1,8 +1,9 @@
 {
-  "versionCode": 20029,
-  "versionName": "2.1.9",
+  "versionCode": 20030,
+  "versionName": "2.2.0",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "b2ff3d972f4341738a7dde7c5f59a62fc8970bd78ddafc50043d4b08d8568ff7",
+  "sha256": "7caf5c38d78d1817ee78eea70322512c8fe337e1a6c0fd602715df0d9a87a8fb",
   "sizeBytes": 28096934,
-  "notes": "Pool bank, Mashin removed, minimap circle fix"
+  "notes": "Graphics settings now persist after exiting and re-entering the launcher.",
+  "size": 28099414
 }
