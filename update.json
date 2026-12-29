@@ -1,8 +1,8 @@
 {
-  "versionCode": 20032,
-  "versionName": "2.2.2",
+  "versionCode": 20033,
+  "versionName": "2.2.3",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "00138cffcc7217d27b590d8cf1385b518d660bd3d8f75a8b6d873f3e2dd1cfbe",
-  "sizeBytes": 28110782,
-  "notes": "Main map player arrow, markers and waypoint fixed. Guard, jump and touch buttons fixed."
+  "sha256": "83e8c4f9ec4e0b6dc5cfcd1bcf25cab10cfbbb5c0e1d2cbaa62f805b03e0118b",
+  "sizeBytes": 28110066,
+  "notes": "Main map arrow, markers, waypoint and legend fixed. Voice chat microphone button fixed."
 }
