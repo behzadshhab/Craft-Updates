@@ -3,7 +3,6 @@
   "versionName": "2.2.0",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
   "sha256": "7caf5c38d78d1817ee78eea70322512c8fe337e1a6c0fd602715df0d9a87a8fb",
-  "sizeBytes": 28096934,
-  "notes": "Graphics settings now persist after exiting and re-entering the launcher.",
-  "size": 28099414
+  "sizeBytes": 28099414,
+  "notes": "Graphics settings now persist after exiting and re-entering the launcher."
 }
