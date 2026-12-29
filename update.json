@@ -1,8 +1,8 @@
 {
-  "versionCode": 20033,
-  "versionName": "2.2.3",
+  "versionCode": 20034,
+  "versionName": "2.2.4",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "83e8c4f9ec4e0b6dc5cfcd1bcf25cab10cfbbb5c0e1d2cbaa62f805b03e0118b",
-  "sizeBytes": 28110066,
-  "notes": "Main map arrow, markers, waypoint and legend fixed. Voice chat microphone button fixed."
+  "sha256": "73e8485746b6410286dd8c418aebe55590b20576c6aaccbe66a90ee1a77b7d40",
+  "sizeBytes": 28113498,
+  "notes": "Minimap player arrow much smaller. Pool kart be kart bank card number field (no cash pay; server bank flow pending). Themes Paszamine 1-4 wallpapers. Chat text bigger and readable."
 }
