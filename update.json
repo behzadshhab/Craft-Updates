@@ -1,10 +1,8 @@
 {
-  "versionCode": 20028,
-  "versionName": "2.1.8",
+  "versionCode": 20029,
+  "versionName": "2.1.9",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "57eab41f8474e42332a1223458041bd97f30bfdfff4b21f7db67095b980dba47",
-  "sizeBytes": 28095782,
-  "notes": "Craft 2.1.8: minimap tap opens pause map, Tamas full labels centered",
-  "mandatory": false,
-  "changelog": "2.1.8: minimap tap opens pause map; Tamas full labels Pak Kardan/Tamas/Javab/Ghat, centered keypad numbers."
+  "sha256": "b2ff3d972f4341738a7dde7c5f59a62fc8970bd78ddafc50043d4b08d8568ff7",
+  "sizeBytes": 28096934,
+  "notes": "Pool bank, Mashin removed, minimap circle fix"
 }
