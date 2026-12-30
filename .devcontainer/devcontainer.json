@@ -1,0 +1,12 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "behzadshhab/Craft-Launcher-Private": {
+          "permissions": { "contents": "read" }
+        }
+      }
+    }
+  }
+}
