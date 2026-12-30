@@ -1,8 +1,8 @@
 {
-  "versionCode": 20034,
-  "versionName": "2.2.4",
+  "versionCode": 20035,
+  "versionName": "2.2.5",
   "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "73e8485746b6410286dd8c418aebe55590b20576c6aaccbe66a90ee1a77b7d40",
-  "sizeBytes": 28113498,
-  "notes": "Minimap player arrow much smaller. Pool kart be kart bank card number field (no cash pay; server bank flow pending). Themes Paszamine 1-4 wallpapers. Chat text bigger and readable."
+  "sha256": "d1ea6abaa73edab277fba505a9689f9171b4f4c15f3fe0134346e30d65b2ff02",
+  "sizeBytes": 28114614,
+  "notes": "TEST: main map player arrow, waypoint ring, gang-zone fix. Please verify."
 }
