@@ -1,8 +1,8 @@
 {
-  "versionCode": 20035,
-  "versionName": "2.2.5",
-  "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/craft-latest/craft.apk",
-  "sha256": "d1ea6abaa73edab277fba505a9689f9171b4f4c15f3fe0134346e30d65b2ff02",
-  "sizeBytes": 28114614,
-  "notes": "TEST: main map player arrow, waypoint ring, gang-zone fix. Please verify."
+  "versionCode": 20037,
+  "versionName": "2.2.7",
+  "apkUrl": "https://github.com/behzadshhab/Craft-Updates/releases/download/v2.2.7/craft.apk",
+  "sha256": "f62c3939e3972f64fed8f526a3d97b1db3c5009b9585423d9b934b61f525fd96",
+  "sizeBytes": 28113258,
+  "notes": "TEST 2.2.7: tyre repair, vehicle camera, sprint green-zone. Please verify."
 }
